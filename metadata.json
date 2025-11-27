@@ -1,0 +1,7 @@
+{
+  "name": "Farmer Aide",
+  "description": "A user-friendly app for Filipino rice farmers to diagnose crop diseases and manage their farms, featuring an LGU admin dashboard for validation and advisories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
